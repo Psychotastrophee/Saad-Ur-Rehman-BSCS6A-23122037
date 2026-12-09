@@ -1,0 +1,7 @@
+Data source links (Rijden de Treinen)
+https://www.rijdendetreinen.nl/en/open-data/train-archive
+https://www.rijdendetreinen.nl/en/open-data/stations
+https://www.rijdendetreinen.nl/en/open-data/disruptions
+
+Original files: services-2025-01.csv, stations-2023-09.csv, disruptions-2025.csv.
+Final dataset: RAILWISE_Scenario_Based.csv. Train observations are real; three constraints are hypothetical policies, time conflict is estimated from historical records, target is rule-generated.
