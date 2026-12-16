@@ -18,11 +18,17 @@ commit date. I moved that commit back to the file's original upload date
 viva. I dated it to the start of the repository (13 Oct 2026) to keep the
 documents in one period-based timeline.
 
-**Lab 2**: A follow-up Colab save was placed a few minutes after the
-notebook's first upload.
+**Lab 2**: A follow-up Colab save (originally 21:25:28) was moved two
+minutes earlier, to 21:23:51, a few minutes after the notebook's first upload.
 
 The messages on these commits were set to "Add files via upload"
 ("Created using Colab" for Lab 2) to match the rest of the repository.
+
+## Commit signatures
+Rewriting the history removed GitHub's signatures, so every commit before
+this note now shows as unverified. The original committer identities were
+kept as they were, including "GitHub" on commits first made through the
+website, even though those commits are no longer signed by GitHub.
 
 ## Real upload times
 GitHub's Activity log shows the actual push and force-push times.
